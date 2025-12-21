@@ -140,12 +140,3 @@ chrome_path = "/usr/bin/google-chrome"  # Chrome 브라우저 경로
 ```
 streamlit run app.py
 ```
-<br/><br/>
-
-## 4. **모델 설명**
-<br/><br/>
-
-
-
-
-
