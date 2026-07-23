@@ -155,8 +155,8 @@ streamlit run app.py
 
 ### 8. 팀 구성
 
-| 이름 | 역할 | GitHub |
-|조치연|인공지능 학습 및 파이프라인 설계|---|
+| 이름 | 역할 | GitHub |<br>
+|조치연|인공지능 학습 및 파이프라인 설계|---|<br>
 |이현규|웹 서버 관리 및 UI 설계|---|
 
 <br/>
@@ -298,8 +298,8 @@ Once running, enter your **OpenAI (or Clova X) API key**, choose a model, and fi
 
 ### 8. Team
 
-| Name | Role | GitHub |
-|조치연|인공지능 학습 및 파이프라인 설계|---|
+| Name | Role | GitHub |<br>
+|조치연|인공지능 학습 및 파이프라인 설계|---|<br>
 |이현규|웹 서버 관리 및 UI 설계|---|
 
 </content>
