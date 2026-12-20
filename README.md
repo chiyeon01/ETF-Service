@@ -3,7 +3,6 @@
 # 💸 ETF Service — "적립식 투자자"를 위한 전략적 ETF 투자 서비스
 ### AI Agent for Dollar-Cost Averaging ETF Investors
 
-![image](https://github.com/user-attachments/assets/40b0d03a-3a07-4742-84ac-c497f6dcff97)
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
